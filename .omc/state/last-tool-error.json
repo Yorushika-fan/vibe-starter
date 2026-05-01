@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"gh auth status 2>&1\",\"description\":\"Check if gh auth succeeded\"}",
-  "error": "Exit code 1\nYou are not logged into any GitHub hosts. To log in, run: gh auth login\n\nYou are not logged into any GitHub hosts. To log in, run: gh auth login",
-  "timestamp": "2026-05-01T01:17:55.827Z",
-  "retry_count": 2
-}
